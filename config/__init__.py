@@ -1,0 +1,1 @@
+# CoreBank ATM Configuration Package
